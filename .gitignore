@@ -28,3 +28,25 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+
+### Additional Java / Git exclusions ###
+
+# Java compiled files
+*.class
+
+# Build folders
+target/
+build/
+
+# IntelliJ temporary files
+.idea/workspace.xml
+.idea/tasks.xml
+
+# Log files
+*.log
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
