@@ -1,0 +1,70 @@
+what is array
+Array = collection of multiple values of the same data type stored under one variable name.
+
+
+Why did Array come?
+Suppose we have marks of 100 students.
+
+Without array:
+
+int mark1;
+int mark2;
+...
+int mark100;
+
+This creates a lot of variables and makes the program difficult to manage.
+
+Solution
+
+Array:
+
+int[] marks = new int[100];
+
+Now one variable marks can manage 100 integer values.
+
+
+
+Important Rules of Array
+Rule 1 — Same data type
+An array stores values of the same data type.
+
+Rule 2 — Array has fixed size
+Once an array is created, its size cannot be changed.
+
+Rule 3 — Index starts from 0
+
+
+
+Primitive vs Non-Primitive Data Types
+
+The main difference is:
+
+Primitive → stores a simple value
+Non-Primitive → stores a reference to an object/value
+
+1. Primitive Data Type
+
+Primitive types are the basic built-in data types.
+
+In primitive type there object cannot be created
+
+eg :- byte
+      short
+      int
+      long
+      float
+      double
+      char
+      boolean
+
+2. Non-Primitive Data Type
+
+Non-primitive types are generally objects or references to objects.
+
+In Non -primitive type there object can be created
+
+eg :- String
+      Array
+      Class
+      Object
+      Interface

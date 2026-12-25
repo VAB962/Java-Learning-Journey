@@ -1,0 +1,16 @@
+
+                        Non-Numeric Data type  => 1)char
+                                                  2)boolean
+
+Primitive Data type  (8 Primitive Datatype)
+
+
+                                                    Floating point datatype   =>    1)float
+                                                                                    2)double
+
+                        Numeric Data type
+
+                                                    Integer point datatype    =>  1)byte(8 bit memory)-128 to 127
+                                                                                  2)short
+                                                                                  3)int
+                                                                                  4)long

@@ -1,0 +1,116 @@
+1. What is a String?
+A String is a sequence of characters used to store and manipulate text.
+String is non primitive datatype because the size of string is not fix
+string is type of object that object is an immutable object
+String name = "Vishal";
+
+Here:
+- String → class/type
+- name → reference variable
+- "Vishal" → String object/value
+Examples:
+String name = "Vishal";
+String city = "Pune";
+String message = "Hello World";
+String number = "12345";
+
+Even "12345" is a String because it represents text, not a numeric value.
+
+
+
+
+
+2. Why was String needed?
+Imagine Java had no String.
+To store:
+V I S H A L
+
+you would need to work with individual characters:
+char[] name = {'V', 'i', 's', 'h', 'a', 'l'};
+
+This would make text manipulation difficult.
+So Java provides the String class to make working with text easy.
+Instead of:
+char[] name = {'V', 'i', 's', 'h', 'a', 'l'};
+
+we can simply write:
+String name = "Vishal";
+
+
+
+3. String is a class
+This is very important.
+String is not a primitive data type.
+Primitive examples:
+int
+char
+float
+double
+boolean
+byte
+short
+long
+
+String is a class.
+String name = "Vishal";
+
+Internally, String comes from:
+java.lang.String
+
+You don't need to import it because java.lang is automatically available.
+
+
+
+
+4. Why is String special in Java?
+String is a class, but Java gives it special support.
+in that class many method are there
+You can create a String using:
+String name = "Vishal";
+
+You don't need:
+String name = new String("Vishal");
+
+Although both are valid.
+The first form is called a String literal.
+The second creates a String using the new operator.
+
+
+
+
+5. Two ways to create String
+Method 1 — String literal ⭐
+String s1 = "Hello";
+
+This is the most commonly used method.
+Method 2 — Using new
+String s2 = new String("Hello");
+
+Both contain:
+Hello
+
+But their memory behavior is different.
+This leads to an important topic:
+String Pool
+
+
+
+String Constant Pool?
+=>The String Constant Pool (SCP) is a special area in the Heap memory where Java stores String literals.
+String s1 = "Java";
+=>SCP was present in Method area until 1.6 version , but after 1.6 version it was shifted to heap area
+=>SCP is not applicable for garbage collection as JVM internally creates reference variable for each string literal object
+
+
+String is immutable ?
+=>immutable concept is used for "String Object". i.e. String object are immutable. it means once's object is created ; its
+data and state could not be changed but a new string object is created
+=>string is immutable in class because string object are cached in string pool. since cached string literal are shared
+between multiple person there is always a risk , where one person action would affect all another persons
+e.g- if one person change the city from 'mohali' to 'delhi' , all other person will also get affected
+
+
+
+why String class is final?
+String class got special feature which is not available to other java class and making the string class final prevent
+subclasses that could break this assumptions

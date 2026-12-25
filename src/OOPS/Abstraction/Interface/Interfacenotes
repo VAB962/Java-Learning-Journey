@@ -1,0 +1,17 @@
+1. One class can implement multiple interfaces.
+
+2. Use implements, not extends:
+       class MultipleInterface implements ll, ww
+
+3. Every abstract method from every implemented interface
+   must be implemented by the class.
+
+4. Interface methods are public abstract by default.
+
+5. Therefore, implemented methods must be public.
+
+6. @Override tells Java that we are implementing/overriding
+   a method declared in the interface.
+
+7. Multiple inheritance is possible through interfaces:
+       class → implements → interface1, interface2
